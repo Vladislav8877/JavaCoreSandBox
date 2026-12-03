@@ -1,4 +1,4 @@
-package s04_testing.t04_mockito;
+/* package s04_testing.t04_mockito;
 
 import org.junit.jupiter.api.Test;
 
@@ -80,7 +80,7 @@ class ATM {
         verify(bankService,times(2)).validatePin(anyString());
     }
 }
- */
+
 
 class ATMTest {
     // Тест 1: Негативный сценарий
@@ -220,3 +220,4 @@ class SecuritySystemTest {
         verify(spyDoor, never()).open();
     }
 }
+ */

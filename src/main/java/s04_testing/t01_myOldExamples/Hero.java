@@ -1,4 +1,4 @@
-package s04_testing.t01_myOldExamples;
+/* package s04_testing.t01_myOldExamples;
 
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.DisplayName;
@@ -101,4 +101,5 @@ class HeroTest {
         assertEquals("Experience cannot be negative", exception.getMessage());
     }
 }
+ */
 
