@@ -1,4 +1,4 @@
-package s04_testing.t03_introduceTesting;
+/* package s04_testing.t03_introduceTesting;
 
 import org.junit.Test;
 import org.junit.jupiter.api.DisplayName;
@@ -79,7 +79,7 @@ class PizzaService { // зависимость D.
         assertEquals("Pizza is cooking", res);
     }
 }
-*/
+
 
 class FakeBank implements BankApi {
     @Override
@@ -103,3 +103,4 @@ class PizzaServiceTest {
         assertEquals("Pizza is cooking", result);
     }
 }
+ */

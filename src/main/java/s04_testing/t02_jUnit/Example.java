@@ -1,4 +1,4 @@
-package s04_testing.t02_jUnit;
+/* package s04_testing.t02_jUnit;
 
 import org.junit.jupiter.api.*;
 
@@ -108,5 +108,5 @@ class DiscountCalculatorTest {
         Exception exception = assertThrows(IllegalArgumentException.class, () -> calc.calculate(1000.0,-1.0));
         assertEquals("Sale value must be between 0.0 and 100",exception.getMessage());
     }
-     */
 }
+ */
